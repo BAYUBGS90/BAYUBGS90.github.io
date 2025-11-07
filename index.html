@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Portfolio Website</title>
+  </head>
+  <body>
+    <nav>
+      <div class="logo" data-aos="zoom-in" data-aos-duration="1500">
+        # <span>OPENTOWORK</span>
+      </div>
+      <div class="nav-container">
+        <div class="links">
+          <a
+            href="index.html"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="100"
+            >Home</a
+          >
+          <a
+            href="skills.html"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="200"
+            >Skills</a
+          >
+          <a
+            href="projects.html"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="300"
+            >Projects</a
+          >
+          <a
+            href="contact.html"
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            data-aos-delay="500"
+            >Contact</a
+          >
+        </div>
+      </div>
+      <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+      <div class="dropdown">
+        <div class="links">
+          <a href="index.html" onclick="cancel()">Home</a>
+          <a href="skills.html" onclick="cancel()">Skills</a>
+          <a href="projects.html" onclick="cancel()">Projects</a>
+          <a href="contact.html" onclick="cancel()">Contact</a>
+          <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+        </div>
+      </div>
+    </nav>
+    <section>
+      <div class="main-container">
+        <div class="content">
+          <h1
+            data-aos="fade-right"
+            data-aos-duration="1500"
+            data-aos-delay="600"
+          >
+            Hey I'm <span>Bayu Bagas Putra</span>
+          </h1>
+          <div
+            data-aos="fade-left"
+            data-aos-duration="1500"
+            data-aos-delay="800"
+            class="typewriter"
+          >
+            Interested in <span class="typewriter-text"></span
+            ><label for="">|</label>
+          </div>
+          <p
+            data-aos="flip-down"
+            data-aos-duration="1500"
+            data-aos-delay="1000"
+          >
+            Memiliki ketertarikan pada pengembangan aplikasi web yang efisien,
+            perancangan desain grafis yang komunikatif, serta penerapan
+            teknologi AI berbasis model bahasa besar (LLM), dengan dukungan
+            kemampuan administrasi yang terstruktur dan berorientasi pada
+            ketelitian.
+          </p>
+          <div class="social-links">
+            <a
+              href="https://www.linkedin.com/in/bayu-bagas-putra-55290b21a/"
+              target="_blank"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1200"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a
+              href="https://github.com/BAYUBGS90"
+              target="_blank"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1300"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/baybgs_/"
+              target="_blank"
+              data-aos="fade-up"
+              data-aos-duration="1500"
+              data-aos-delay="1400"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+
+          <a href="CV Bayu Bagas Putra.pdf" download>
+            <button
+              data-aos="zoom-in"
+              data-aos-duration="1500"
+              data-aos-delay="1700"
+            >
+              Download CV
+            </button>
+          </a>
+        </div>
+        <div class="image" data-aos="zoom-in" data-aos-duration="2000">
+          <img src="main.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <footer data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200">
+      <div class="footer-container">
+        <div class="footer-about" data-aos="fade-up" data-aos-delay="300">
+          <h3>Bayu Bagas Putra</h3>
+          <p>
+            Passionate in developing, graphic design, and digital
+            administration. Let’s connect and create something impactful!
+          </p>
+        </div>
+        <div class="footer-social" data-aos="fade-up" data-aos-delay="500">
+          <a
+            href="https://www.linkedin.com/in/bayu-bagas-putra-55290b21a/"
+            target="_blank"
+          >
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <a href="https://github.com/BAYUBGS90" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.instagram.com/baybgs_/" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+        <p class="footer-copy" data-aos="fade-up" data-aos-delay="700">
+          © 2025 Bayu Bagas Putra. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({ offset: 0 });
+    </script>
+  </body>
+</html>
